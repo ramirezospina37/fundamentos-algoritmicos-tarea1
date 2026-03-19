@@ -1,0 +1,67 @@
+RETO A
+Algoritmo Boveda
+	
+    Definir A, B, C, alarma, puerta Como Logico
+	
+    // Estado inicial
+    A <- Falso
+    B <- Falso
+    C <- Falso
+    alarma <- Falso
+    puerta <- Falso
+	
+    // Paso 1: Encender A
+    A <- Verdadero
+	
+    // Paso 2: Encender B (puede activar alarma)
+    B <- Verdadero
+    Si A Y B Entonces
+        alarma <- Verdadero
+    FinSi
+	
+    // Paso 3: Encender C para apagar alarma
+    C <- Verdadero
+    Si A Y C Entonces
+        alarma <- Falso
+    FinSi
+	
+    // Verificar si la puerta se abre
+    Si A Y B Y NO alarma Entonces
+        puerta <- Verdadero
+    FinSi
+	
+    // Resultado
+    Si puerta Entonces
+        Escribir "Puerta abierta"
+    Sino
+        Escribir "Puerta cerrada"
+    FinSi
+	
+FinAlgoritmo
+
+
+RETO B
+Algoritmo EvaluacionDetallada
+
+Definir paso1, paso2, paso3, paso4 Como Logico
+Definir num Como Entero
+
+// Parte 1
+num <- 15 MOD 4
+num <- num + 2
+paso1 <- num = 5
+paso2 <- NO paso1
+
+// Parte 2
+paso3 <- 10 * 2 > 15
+
+paso4 <- 8 / 4 <= 1
+paso4 <- NO paso4
+
+// Resultado final
+paso3 <- paso3 Y paso4
+paso2 <- paso2 O paso3
+
+Escribir "Resultado final: ", paso2
+
+FinAlgoritmo

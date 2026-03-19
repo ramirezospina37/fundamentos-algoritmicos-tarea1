@@ -1,0 +1,72 @@
+5. Taller Práctico 
+ACTIVIDAD 1 Algoritmo Lógico (Cajero Automático)
+Algoritmo CajeroAutomatic
+	
+    Definir monto, b50, b20, b10, resto Como Entero
+	
+    Escribir "Ingrese el monto a retirar:"
+    Leer monto
+	
+    Si monto < 10 Entonces
+        Escribir "Error: monto insuficiente"
+    Sino
+        Si monto MOD 10 <> 0 Entonces
+            Escribir "Error: el monto debe terminar en 0"
+        Sino
+            b50 <- trunc(monto / 50)
+            resto <- monto MOD 50
+			
+            b20 <- trunc(resto / 20)
+            resto <- resto MOD 20
+			
+            b10 <- trunc(resto / 10)
+			
+            Escribir "Billetes de 50: ", b50
+            Escribir "Billetes de 20: ", b20
+            Escribir "Billetes de 10: ", b10
+        FinSi
+    FinSi
+	
+FinAlgoritmo
+
+ACTIVIDAD 2 Evaluador Nivel Máster
+1Algoritmo Evaluacion1
+	
+    Definir resultado Como Logico
+	
+    resultado <- NO( (25 MOD 4) * 3 >= 10 ) Y ( 15 / 3 = 5 )
+	
+    Escribir "Resultado: ", resultado
+	
+FinAlgoritmo
+
+2Algoritmo Evaluacion2
+		
+		Definir resultado Como Logico
+		
+		resultado <- (100 MOD 7) * 2 <> 12 O NO( 5 + 3 * 2 <= 11 Y 4^2 = 16 )
+		
+		Escribir "Resultado: ", resultado
+		
+FinAlgoritmo
+
+
+3Algoritmo Evaluacion3
+	
+    Definir resultado Como Logico
+	
+    resultado <- NO( NO(8 > 10) Y ( (5*3) MOD 2 = 1 ) ) O ( 10 = 10.0 )
+	
+    Escribir "Resultado: ", resultado
+	
+FinAlgoritmo
+
+4Algoritmo Evaluacion4
+	
+    Definir resultado Como Logico
+	
+    resultado <- (2^3 + 4) / 3 > 3 Y ( NO(5 = 5) O (10 MOD 3 = 1) )
+	
+    Escribir "Resultado: ", resultado
+	
+FinAlgoritmo
